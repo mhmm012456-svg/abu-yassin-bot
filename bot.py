@@ -60,7 +60,7 @@ def on_msg(m):
     prompt = f"طلب العميل ({t}): رحب به باختصار واطلب البيانات الخمسة (نوع المعاملة، النوع والموديل، المنشأ أو المدينة، الوجهة، الكمية والميزانية والمدة)."
     try:
         r = client.models.generate_content(
-            model="gemini-flash-lite-latest",
+     gemini-2.5-flash
             contents=prompt,
             config={"system_instruction": ROLE},
         )
